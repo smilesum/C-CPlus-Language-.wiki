@@ -1,3 +1,12 @@
 ## unlink
+`int unlink(const char* pathname)`
 
-参考资料：[http://blog.chinaunix.net/uid-28852942-id-3688903.html](http://blog.chinaunix.net/uid-28852942-id-3688903.html)
+将pathname指定的文件的链接数-1，但并不会直接删除文件，由操作系统根据文件的链接数以及是否有进程仍打开该文件来决定是否删除。
+举例：
+1. 用户fopen新建temp文件
+2. ls 可以查看到temp文件
+3.  用户unlink该文件
+4. ls无法查看到文件
+5. 用户进程仍然可以往文件中写入数据，证实文件并未被关闭
+
+参考：[http://blog.chinaunix.net/uid-28852942-id-3688903.html](http://blog.chinaunix.net/uid-28852942-id-3688903.html)
