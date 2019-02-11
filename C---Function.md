@@ -9,4 +9,10 @@
 4. ls无法查看到文件
 5. 用户进程仍然可以往文件中写入数据，证实文件并未被关闭
 
-参考：[http://blog.chinaunix.net/uid-28852942-id-3688903.html](http://blog.chinaunix.net/uid-28852942-id-3688903.html)
+demo：[http://blog.chinaunix.net/uid-28852942-id-3688903.html](http://blog.chinaunix.net/uid-28852942-id-3688903.html)
+
+## offsetof
+`size_t offsetof(structName, memberName)`
+
+返回结构体成员在结构体中的偏移字节数
+demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
