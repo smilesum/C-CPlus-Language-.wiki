@@ -16,3 +16,8 @@ demo：[http://blog.chinaunix.net/uid-28852942-id-3688903.html](http://blog.chin
 
 返回结构体成员在结构体中的偏移字节数
 demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
+
+## WIFEXITED
+`int WIFEXITED(pid_t status)`
+
+判断程序是否正常退出，正常退出返回非零值
