@@ -21,3 +21,8 @@ demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
 `int WIFEXITED(pid_t status)`
 
 判断程序是否正常退出，正常退出返回非零值
+
+## __NR_gettid
+`uint32_t thread_id=syscall(_NR_gettid)`
+
+获取线程id
