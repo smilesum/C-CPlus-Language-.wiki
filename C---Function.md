@@ -26,3 +26,9 @@ demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
 `uint32_t thread_id=syscall(_NR_gettid)`
 
 获取线程id
+
+## strtoul
+
+`unsigned long strtoul(const char* nptr, char** endptr, int base)`
+
+将nptr代表的数字字符串方按base进制到十进制进行转换
