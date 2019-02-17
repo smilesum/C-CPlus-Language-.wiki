@@ -32,3 +32,68 @@ demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
 `unsigned long strtoul(const char* nptr, char** endptr, int base)`
 
 将nptr代表的数字字符串方按base进制到十进制进行转换
+
+## strchr
+
+`char* strchr(const char *s, char *c) : 查找c在s中第一次出现的位置`
+
+## strcspn
+
+`size_t strcspn(const char *s, const char *reject): 从s开头的连续且没有任意一个字符属于reject的，返回这个子字符串长度`
+
+## strspn
+
+`size_t strspn(const char *s, const char *accept): 与strcspn相反，返回s开始的且均在accept中的字符串长度`
+
+
+## strokr
+`char  *strtok(char s[], const char* delim)`
+
+源码
+
+`    
+
+    char *s;        
+    
+    const char *delim; 
+ 
+{
+
+    static char *lasts;
+
+    register int ch;
+
+    if (s == 0)
+	s = lasts;
+    do {
+	if ((ch = *s++) == '\0')
+	    return 0;
+    } while (strchr(delim, ch));
+    --s;
+    lasts = s + strcspn(s, delim);
+    if (*lasts != 0)
+	*lasts++ = 0;
+    return s;
+}
+`
+
+使用：
+1）一维分割：
+
+`
+int in=0;
+
+char buffer[]="a,b,c";
+
+char *p[3];
+
+char *buf=buffer;
+
+while((p[in++]=strtok(buf, ","))!=NULL) {
+
+     buf=NULL;
+
+}
+`
+
+2) 二维分割，对于二维情况使用strtok会将lasts破坏，
