@@ -45,8 +45,11 @@ demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
 
 `size_t strspn(const char *s, const char *accept): 与strcspn相反，返回s开始的且均在accept中的字符串长度`
 
+## strpbrk
+`char *strpbrk(const char *s1, const char *s2): 查找s1中第一个含有s2中任意字符串的位置，并返回`
 
-## strokr
+
+## strtok
 `char  *strtok(char s[], const char* delim)`
 
 源码
@@ -96,4 +99,4 @@ while((p[in++]=strtok(buf, ","))!=NULL) {
 }
 `
 
-2) 二维分割，对于二维情况使用strtok会将lasts破坏，
+2) 二维分割，对于二维情况使用strtok会将lasts破坏
