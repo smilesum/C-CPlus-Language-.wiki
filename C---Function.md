@@ -100,4 +100,5 @@ while((p[in++]=strtok(buf, ","))!=NULL) {
 `
 
 2) 二维分割，对于二维情况使用strtok会将lasts破坏
+源码：https://blog.csdn.net/sjin_1314/article/details/8242098
 demo:https://www.jb51.net/article/43744.htm
