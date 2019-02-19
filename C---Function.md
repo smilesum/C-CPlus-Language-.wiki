@@ -163,6 +163,6 @@ demo:https://www.jb51.net/article/43744.htm
 ```c++
 int sscanf(const char *str, const char *format, arg)
 //demo
-sccanf(buff, "%s", name)
+sscanf(buff, "%s", name)
 ```
 将str的字符串以format格式写入arg
