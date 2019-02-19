@@ -54,8 +54,7 @@ demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
 
 源码
 
-`    
-
+```c++
     char *s;        
     
     const char *delim; 
@@ -78,12 +77,12 @@ demo：http://www.runoob.com/cprogramming/c-macro-offsetof.html
 	*lasts++ = 0;
     return s;
 }
-`
+```
 
 使用：
 1）一维分割：
 
-`
+```c++
 int in=0;
 
 char buffer[]="a,b,c";
@@ -97,10 +96,10 @@ while((p[in++]=strtok(buf, ","))!=NULL) {
      buf=NULL;
 
 }
-`
+```
 
 2) 二维分割，对于二维情况使用strtok会将lasts破坏
-`
+```c++
 /*  
  * strtok_r.c:  
  * Implementation of strtok_r for systems which don't have it.  
@@ -156,6 +155,14 @@ char *strtok_r(char *s, const char *delim, char **save_ptr) {
    
     return token;   
 }  
- `
+ ```
 源码：https://blog.csdn.net/sjin_1314/article/details/8242098
 demo:https://www.jb51.net/article/43744.htm
+
+## sscanf
+```c++
+int sscanf(const char *str, const char *format, arg)
+//demo
+sccanf(buff, "%s", name)
+```
+将str的字符串以format格式写入arg
