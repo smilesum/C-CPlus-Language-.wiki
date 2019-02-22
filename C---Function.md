@@ -166,3 +166,22 @@ int sscanf(const char *str, const char *format, arg)
 sscanf(buff, "%s", name)
 ```
 将str的字符串以format格式写入arg
+
+## opendir
+`DIR* opendir(const char *path)`
+获取path子目录下的所有文件和目录列表，如果path为文件则返回NULL
+
+## readdir
+`struct dirent* readdir(DIR* dir_handle)`
+循环读取opendir返回的值，文件和目录都会读取
+返回值：
+```c++
+struct dirent
+{
+　　long d_ino; /* inode number 索引节点号 */
+　　off_t d_off; /* offset to this dirent 在目录文件中的偏移 */
+　　unsigned short d_reclen; /* length of this d_name 文件名长 */
+　　unsigned char d_type; /* the type of d_name 文件类型 */
+　　char d_name [NAME_MAX+1]; /* file name (null-terminated) 文件名，最长255字符 */
+}
+```
