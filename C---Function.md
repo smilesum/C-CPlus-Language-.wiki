@@ -185,3 +185,8 @@ struct dirent
 　　char d_name [NAME_MAX+1]; /* file name (null-terminated) 文件名，最长255字符 */
 }
 ```
+## strncmp
+```c++
+int strncmp(const char *str1, const char *str2, int n)
+比较str1与str2的前n个字符
+```
