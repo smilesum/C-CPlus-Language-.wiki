@@ -202,3 +202,9 @@ _STRUCT_TIMEVAL
 };
 为从计算机元年开始到现在的秒和微妙
 ```
+
+## random_shuffle
+```c++
+void random_shuffle(_RandomAccessIterator __first, _RandomAccessIterator __last)
+将从_first到_last-1的数据随机打乱
+```
