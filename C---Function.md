@@ -190,3 +190,15 @@ struct dirent
 int strncmp(const char *str1, const char *str2, int n)
 比较str1与str2的前n个字符
 ```
+
+## gettimeofday
+```c++
+int gettimeofday(struct timeval *tv, struct timezone *tz)
+获取当前的时间，存入tv,时区信息存入tz
+_STRUCT_TIMEVAL
+{
+	__darwin_time_t	        tv_sec;	        /* seconds */
+	__darwin_suseconds_t    tv_usec;        /* and microseconds */
+};
+为从计算机元年开始到现在的秒和微妙
+```
