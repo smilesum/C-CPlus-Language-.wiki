@@ -248,7 +248,7 @@ memset(buffer, 0x0, sizeof(buffer));
 ret =snprintf(buffer, 10, "%s", "123");
 ```
 
-##vsnprintf
+## vsnprintf
 与snprintf一样，只是将... 参数换成了va_list
 ```c++
 int sprintf(char* buffer, const char* format, ...); 
