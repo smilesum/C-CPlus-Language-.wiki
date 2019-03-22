@@ -210,6 +210,7 @@ void random_shuffle(_RandomAccessIterator __first, _RandomAccessIterator __last)
 ```
 
 ## va_start
+用于获取参数
 ```c++
 #include <stdio.h>
 #include <stdarg.h>
@@ -231,4 +232,25 @@ int main(void)
     printf("%d\n", add_nums(4, 25, 25, 50, 50));
 }
 //150
+```
+
+## snprintf
+```c++
+snprintf(char *buffer, int n, char *format, ...)
+//将...的参数按照format格式写入buffer，最多写入n个
+//返回值：...的长度
+
+char buffer[256];
+//返回值ret = 13,buffer中的内容为123456789
+int ret = snprintf(buffer, 10, "%s", "1234567890abc");
+memset(buffer, 0x0, sizeof(buffer));
+//返回值ret = 3,buffer中的内容为123
+ret =snprintf(buffer, 10, "%s", "123");
+```
+
+##vsnprintf
+与snprintf一样，只是将... 参数换成了va_list
+```c++
+int sprintf(char* buffer, const char* format, ...); 
+int vsprintf(char* buffer, const char* format, va_list ap);
 ```
