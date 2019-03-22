@@ -262,3 +262,24 @@ int fcntl(int fd, int cmd)
 //cmd:
 //F_GETFL:取得fd的文件状态标志
 ```
+
+## setsockopt
+```c++
+int setsockopt(int s, int level, int optname, const void *optval, socklen_t optlen)
+//s套接字描述符
+//level: 预设置的网络层
+//optval：设置的值
+//optlen：optval长度
+//参考：http://c.biancheng.net/cpp/html/374.html
+//optname:可能参数如下
+//SO_SNDBUF：设置发送缓存区大小
+//TCP_NODELAY:是否将包合并ack
+//SO_KEEPALⅣE：是否保持长连接
+//SO_SNDTIMEO:发送超时
+```
+
+## getaddrinfo
+```c++
+int getaddrinfo(const char *nodename, const char *servname, struct addrinfo *hints, struct addrinfo **res)
+//根据hints的要求，将nodename的地址信息解析到res。
+```
