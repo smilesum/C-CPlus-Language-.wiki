@@ -254,3 +254,11 @@ ret =snprintf(buffer, 10, "%s", "123");
 int sprintf(char* buffer, const char* format, ...); 
 int vsprintf(char* buffer, const char* format, va_list ap);
 ```
+
+## fcntl
+根据文件描述符来操作文件特性
+```c++
+int fcntl(int fd, int cmd)
+//cmd:
+//F_GETFL:取得fd的文件状态标志
+```
